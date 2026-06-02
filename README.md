@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Language Translation Tool 🌐
 
 A web-based language translation tool built with Python and Streamlit, using the free MyMemory Translation API.
@@ -74,3 +75,6 @@ The application will open in your default web browser at `http://localhost:8501`
 - Support for more languages
 - Translation history
 - File upload for document translation
+=======
+# Code-Alpha-intenship-task1
+>>>>>>> 95de281761028f6f36c414d3b9d3db7ec4bd8c27
